@@ -1,4 +1,4 @@
-![Banner](./GitHub_Banner_1.png)
+![Banner](./GitHub_Banner_1_NoLink.png)
 # Alessandro Toma
 
 Cross-Media & Visual Designer and Front-End Developer based in Veneto, Italy.  
