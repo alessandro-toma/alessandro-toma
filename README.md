@@ -22,9 +22,9 @@ Cross-Media & Visual Designer and Front-End Developer based in Veneto, Italy.
 
 ### Links & Contact
 - **Portfolio:** `[WORK-IN-PROGRESS]`
-- [**LinkedIn**](https://www.linkedin.com/in/alessandro-toma) `_(alessandro-toma)_`
+- [**LinkedIn**](https://www.linkedin.com/in/alessandro-toma) `(alessandro-toma)`
 - [**GitHub**](https://github.com/alessandro-toma) `(alessandro-toma)`
-- [**YouTube**](https://www.youtube.com/@alessandro-toma) `_(@alessandro-toma)_`
-- [**Facebook**](https://www.facebook.com/alessandro.toma.designer) `_(alessandro.toma.designer)_`
-- [**Instagram**](https://www.instagram.com/alessandro.toma.designer) `_(alessandro.toma.designer)_`
+- [**YouTube**](https://www.youtube.com/@alessandro-toma) `(@alessandro-toma)`
+- [**Facebook**](https://www.facebook.com/alessandro.toma.designer) `(alessandro.toma.designer)`
+- [**Instagram**](https://www.instagram.com/alessandro.toma.designer) `(alessandro.toma.designer)`
 - **Email:** alessandro.toma.303@gmail.com
