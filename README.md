@@ -26,12 +26,12 @@ Cross-Media & Visual Designer and Front-End Developer based in Veneto, Italy.
 
 #### Websites
 
-[<img src="icons/AT_Portfolio_Button.svg" height="45" align="absmiddle" alt="**Portfolio**" />](about:blank) `[WORK-IN-PROGRESS]`
+[<img src="icons/AT_Portfolio_Button.svg" height="45" align="absmiddle" alt="**Portfolio**" />](about:blank) `[WORK-IN-PROGRESS]` <br>
 
 #### Socials
-[<img src="icons/Linkedin_Logo2.svg" height="40" align="absmiddle" alt="**LinkedIn**" />](https://www.linkedin.com/in/alessandro-toma) `(alessandro-toma)`
-[<img src="icons/GitHub_Logo2.svg" height="40" align="absmiddle" alt="**GitHub**" />](https://github.com/alessandro-toma) `(alessandro-toma)`
-[<img src="icons/Youtube_Logo2.svg" height="40" align="absmiddle" alt="**YouTube**" />](https://www.youtube.com/@alessandro-toma) `(@alessandro-toma)`
-[<img src="icons/FaceBook_Logo2.svg" height="40" align="absmiddle" alt="**Facebook**" />](https://www.facebook.com/alessandro.toma.designer) `(alessandro.toma.designer)`
-[<img src="icons/Instagram_Logo2.svg" height="40" align="absmiddle" alt="**Instagram**" />](https://www.instagram.com/alessandro.toma.designer) `(alessandro.toma.designer)`
-[<img src="icons/Gmail_Logo2.svg" height="40" align="absmiddle" alt="**Email:**" />](mailto:alessandro.toma.303@gmail.com) `(alessandro.toma.303@gmail.com)`
+[<img src="icons/Linkedin_Logo2.svg" height="40" align="absmiddle" alt="**LinkedIn**" />](https://www.linkedin.com/in/alessandro-toma) `(alessandro-toma)` <br>
+[<img src="icons/GitHub_Logo2.svg" height="40" align="absmiddle" alt="**GitHub**" />](https://github.com/alessandro-toma) `(alessandro-toma)` <br>
+[<img src="icons/Youtube_Logo2.svg" height="40" align="absmiddle" alt="**YouTube**" />](https://www.youtube.com/@alessandro-toma) `(@alessandro-toma)` <br>
+[<img src="icons/FaceBook_Logo2.svg" height="40" align="absmiddle" alt="**Facebook**" />](https://www.facebook.com/alessandro.toma.designer) `(alessandro.toma.designer)` <br>
+[<img src="icons/Instagram_Logo2.svg" height="40" align="absmiddle" alt="**Instagram**" />](https://www.instagram.com/alessandro.toma.designer) `(alessandro.toma.designer)` <br>
+[<img src="icons/Gmail_Logo2.svg" height="40" align="absmiddle" alt="**Email:**" />](mailto:alessandro.toma.303@gmail.com) `(alessandro.toma.303@gmail.com)` <br>
