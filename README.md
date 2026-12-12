@@ -26,7 +26,7 @@ Cross-Media & Visual Designer and Front-End Developer based in Veneto, Italy.
 
 #### Websites
 
-[<img src="icons/AT_Portfolio_Button.svg" height="45" align="absmiddle" alt="**Portfolio**" />](about:blank) `[WORK-IN-PROGRESS]` <br>
+<img src="icons/AT_Portfolio_Button.svg" height="45" align="absmiddle" alt="**Portfolio**" /> `[WORK-IN-PROGRESS]` <br>
 
 #### Socials
 [<img src="icons/Linkedin_Logo2.svg" height="40" align="absmiddle" alt="**LinkedIn**" />](https://www.linkedin.com/in/alessandro-toma) `(alessandro-toma)` <br>
